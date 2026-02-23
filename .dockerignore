@@ -1,0 +1,17 @@
+venv/
+.env
+.git
+.gitignore
+README.md
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+db.sqlite3
+media/
+.DS_Store
+.vscode/
+.idea/
+*.log
+local_settings.py

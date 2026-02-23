@@ -1,0 +1,17 @@
+# Core Django
+Django
+djangorestframework
+
+# Database
+psycopg2-binary
+
+# Environment variables
+python-dotenv
+
+# HTTP requests for Instagram API
+requests
+
+# For testing
+pytest
+pytest-django
+requests-mock
